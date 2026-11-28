@@ -121,6 +121,7 @@ describe("handleIngestion", () => {
     req("/s/..."),
     req("/s/%3Cmessage%3E"),
     req("/s/%3Curl-encoded-thought%3E"),
+    req("/s/%3Curl%20encoded%20thought%3E"),
     req("/s?message=i+remember+things+i+shouldn%27t"),
     req("/s?secret=your+thought"),
     ...["x-message", "x-secret", "x-prompt"].map((key) =>

@@ -128,7 +128,7 @@ a {
   font-size: clamp(22px, 4vw, 32px);
   font-weight: 400;
   line-height: 1.2;
-  margin: 4px 0 16px;
+  margin: 4px 0 8px;
 }
 
 .hero-command {
@@ -143,9 +143,9 @@ a {
   white-space: nowrap;
 }
 
-.hero-instruction {
-  color: var(--text-dim);
-  margin-top: 10px;
+.hero-description {
+  max-width: 64ch;
+  margin-bottom: 14px;
 }
 
 /* ============================================================

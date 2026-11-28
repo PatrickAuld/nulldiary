@@ -11,6 +11,7 @@ const examples = new Set(
     "...",
     "<message>",
     "<url-encoded-thought>",
+    "<url encoded thought>",
   ].map(normalizeExample),
 );
 
