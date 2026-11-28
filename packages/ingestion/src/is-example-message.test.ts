@@ -55,6 +55,7 @@ describe("isExampleMessage", () => {
     "…",
     "<message>",
     "<url-encoded-thought>",
+    "<url encoded thought>",
   ])("recognizes published example or placeholder: %s", (text) => {
     expect(isExampleMessage(text)).toBe(true);
   });
